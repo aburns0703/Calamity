@@ -968,10 +968,7 @@ const SIG=[];/* trees, lamps, billboards */
   at(1,merge([[cyl(.13,.16,.55,14),'#a3261a',0,.28],[new T.SphereGeometry(.14,14,8),'#a3261a',0,.57],[cyl(.045,.045,.09,8),'#c9c2b4',0,.72],[cyl(.07,.07,.42,10),'#c9c2b4',0,.42,0,0,1.571],[cyl(.2,.2,.05,14),'#7d1c14',0,.03]]));
   at(3,merge([[cyl(.31,.25,.85,18),'#2c4a36',0,.45],[cyl(.33,.33,.06,18),'#1f3527',0,.9],[cyl(.26,.26,.02,18),'#0b0b0b',0,.935],[cyl(.32,.32,.04,18),'#1f3527',0,.35]]));
   at(5,merge([[box(.62,.85,.55),'#1d3f73',0,.68],[cyl(.275,.275,.62,20),'#1d3f73',0,1.1,0,0,1.571],[box(.4,.05,.03),'#c9c9c4',0,1.02,.29],...[[-1,-1],[1,-1],[-1,1],[1,1]].map(([a,b])=>[box(.07,.28,.07),'#16305a',a*.26,.14,b*.22])]))}
- const ads=[['HOT SLICE','open till 5','#d8322a','#ffe9c0'],['BODEGA CAT','the musical','#f2b632','#2a1512'],['WATCH OVER US','thank you, Borough Watch','#1f7f7a','#fff'],['SUBWAY SOCKS','mind the gap','#f3e4cc','#b3261e'],['LOUD COFFEE','extra loud','#2a1512','#ff9b5a'],['PIGEON AIR','we get around','#4f8fa0','#fff']];
- for(let i=0;i<14;i++){const a=ads[i%6],c=document.createElement('canvas');c.width=512;c.height=300;const x=c.getContext('2d');x.fillStyle=a[2];x.fillRect(0,0,512,300);x.fillStyle=a[3];x.globalAlpha=.16;x.beginPath();x.arc(410,250,190,0,7);x.fill();x.globalAlpha=1;x.textAlign='center';x.font='90px Impact,sans-serif';x.fillText(a[0],256,160,470);x.font='bold 38px sans-serif';x.fillText(a[1],256,225,460);
-  const tx=new T.CanvasTexture(c);tx.colorSpace=T.SRGBColorSpace;const s=i%2?1:-1,m=new T.Mesh(new T.PlaneGeometry(17,10),pbr({m:{map:tx,roughness:.3},fs:'float sc=.86+.14*step(.35,fract(ob.y*9.))*smoothstep(30.,8.,cd)+.14*smoothstep(8.,30.,cd);eM=diffuseColor.rgb*1.5*sc;diffuseColor.rgb*=.1;'}));
-  m.position.set(-40+s*10.5,rr(14,26),-84+(i>>1)*28);m.rotation.y=-s*Math.PI/2;scene.add(m);const k=new T.Mesh(box(.5,11,18),lam(0x2b2422));k.position.copy(m.position);k.position.x+=s*.4;scene.add(k);const o=inside(V(m.position.x+s*5,2,m.position.z));if(o&&o.bd)o.bd.ext.push([m,m.position.y],[k,k.position.y])}}
+ for(let i=0;i<14;i++)rr(14,26);}
 
 /* ---------- traffic and people ---------- */
 await tick('Filling the streets',.2);
